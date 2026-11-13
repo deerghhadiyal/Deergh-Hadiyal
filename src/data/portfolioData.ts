@@ -130,12 +130,14 @@ export interface WorkProcessItem {
 export const HERO_IMAGE = reelTalkingHeadImg;
 
 export const SOCIAL_LINKS = {
-  youtubeChannel: 'https://youtube.com/@deerghhadiyal',
-  youtubeHandle: '@deerghhadiyal',
-  hacksEditLabel: 'youtube.com/@deerghhadiyal',
-  instagramUrl: 'https://www.instagram.com/deergh_hadiyal/',
+  hacksEditLabel: 'youtube.com/@hack_edit311',
+  hacksYoutube: 'https://www.youtube.com/@hack_edit311',
+  hacksInstagram: 'https://www.instagram.com/hacker_spot311/',
+  hacksHandle: '@hack_edit311',
+  instagramUrl: 'https://www.instagram.com/deergh_hadiyal/?hl=en',
   instagramHandle: '@deergh_hadiyal',
   instagramClean: 'instagram.com/deergh_hadiyal',
+  personalInstagram: 'https://www.instagram.com/deergh_hadiyal/?hl=en',
   email: 'deerghhadiyal@gmail.com',
 };
 
@@ -184,7 +186,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'High-energy editing for Minecraft, GTA, and gameplay content with cinematic cuts, memes, effects, and engaging storytelling.',
     deliverables: 'Full YouTube Video, Highlights, Captions, SFX, Motion Graphics',
-    turnaround: '2–4 Days',
+    turnaround: 'Scope-based schedule',
   },
   {
     index: '02',
@@ -192,7 +194,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Story-driven edits with smooth pacing, cinematic transitions, color grading, sound design, and impactful visual moments.',
     deliverables: 'Cinematic Edit, Color Grade, Transitions, Sound Design',
-    turnaround: '2–5 Days',
+    turnaround: 'Scope-based schedule',
   },
   {
     index: '03',
@@ -200,7 +202,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Custom animations, speed-ramp transitions, and visual effects that elevate your talking-head, documentary, and sports brand content.',
     deliverables: 'After Effects Compositing · Kinetic Typography · Visual Callouts',
-    turnaround: '4K 60fps Render',
+    turnaround: 'Export specs by project',
   },
   {
     index: '04',
@@ -208,7 +210,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Fast-paced short-form content designed to capture attention quickly with punchy cuts, captions, effects, and trending editing styles.',
     deliverables: 'YouTube Shorts, Instagram Reels, Captions, SFX, Transitions',
-    turnaround: '1-2 Days',
+    turnaround: 'Scope-based schedule',
   },
   {
     index: '05',
@@ -216,7 +218,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Professional visual and audio enhancement to give your videos a polished, cinematic, and immersive feel.',
     deliverables: 'Color Correction, Color Grading, SFX, Audio Mixing, Music Sync',
-    turnaround: '1–3 Days',
+    turnaround: 'Scope-based schedule',
   },
   {
     index: '06',
@@ -226,13 +228,21 @@ export const SERVICES: ServiceItem[] = [
     deliverables: 'Long-Form Video, B-Roll, Captions, SFX, Motion Graphics, Thumbnail-ready Frames',
     turnaround: 'AS PER PROJECT SCOPE',
   },
+  {
+    index: '07',
+    title: 'Phonk, Car & Speed Ramp Edits',
+    description:
+      'High-energy edits combining phonk music, cinematic car visuals, smooth speed ramps, beat synchronization, dynamic transitions, and immersive sound design.',
+    deliverables: 'Speed Ramp Cuts, Car Reels, Engine SFX Layers, Reverse Shots, Motion Graphics',
+    turnaround: 'Scope-based schedule',
+  },
 ];
 
 export const WHY_CHOOSE_ME: FeatureReason[] = [
   {
     title: 'Retention-Focused Editing',
     description: 'I edit around pacing, hooks, and visual storytelling to keep viewers engaged from the first second.',
-    metric: 'High-Retention Approach',
+    metric: 'Thoughtful pacing',
   },
   {
     title: 'Gaming Specialist',
@@ -242,12 +252,12 @@ export const WHY_CHOOSE_ME: FeatureReason[] = [
   {
     title: 'Cinematic Visuals',
     description: 'I combine motion graphics, transitions, color grading, and sound design to create polished visuals.',
-    metric: '4K-Ready Workflow',
+    metric: 'Color + finishing',
   },
   {
     title: 'Fast Turnaround',
     description: 'Efficient editing workflow designed to deliver quality content without unnecessary delays.',
-    metric: '2–7 Day Delivery',
+    metric: 'Schedule agreed by project',
   },
   {
     title: 'Detail-Oriented Editing',
@@ -257,7 +267,7 @@ export const WHY_CHOOSE_ME: FeatureReason[] = [
   {
     title: 'Creator-Focused Workflow',
     description: 'I adapt my editing style to your brand, audience, and content goals instead of using a one-size-fits-all template.',
-    metric: '100% Custom Edits',
+    metric: 'Style matched to brief',
   },
 ];
 
@@ -307,7 +317,7 @@ const createImportedShowcaseItem = (
   avgRetention: '—',
   hookRate: '—',
   softwareUsed: '—',
-  defaultYoutubeUrl: SOCIAL_LINKS.youtubeChannel,
+  defaultYoutubeUrl: SOCIAL_LINKS.hacksYoutube,
   colorFilterRaw: 'none',
   colorFilterGraded: 'none',
   fit: 'contain',
@@ -441,12 +451,12 @@ export function downloadPortfolioDossier() {
       max-width: 880px;
       margin: 0 auto;
       background: #0B0B0C;
-      border: 1px solid rgba(255, 106, 50, 0.3);
+      border: 1px solid rgba(183, 155, 255, 0.3);
       border-radius: 14px;
       padding: 48px;
     }
     .header {
-      border-bottom: 1px solid rgba(255, 106, 50, 0.25);
+      border-bottom: 1px solid rgba(183, 155, 255, 0.25);
       padding-bottom: 28px;
       margin-bottom: 32px;
       display: flex;
@@ -463,7 +473,7 @@ export function downloadPortfolioDossier() {
     }
     .tagline {
       font-size: 18px;
-      color: #FF6A32;
+      color: #B79BFF;
       font-weight: 600;
     }
     .contact-meta {
@@ -472,14 +482,14 @@ export function downloadPortfolioDossier() {
       text-align: right;
     }
     .contact-meta a {
-      color: #FF9A62;
+      color: #DDD6FE;
       text-decoration: none;
     }
     h2 {
       font-size: 16px;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: #FF6A32;
+      color: #B79BFF;
       margin: 32px 0 16px;
       border-bottom: 1px solid rgba(255,255,255,0.08);
       padding-bottom: 8px;
@@ -511,7 +521,7 @@ export function downloadPortfolioDossier() {
     }
     .meta-line {
       font-size: 12px;
-      color: #FF9A62;
+      color: #DDD6FE;
       margin-top: 8px;
     }
     .skill-row {
@@ -519,7 +529,7 @@ export function downloadPortfolioDossier() {
       font-size: 14px;
     }
     .skill-row strong {
-      color: #FF6A32;
+      color: #B79BFF;
     }
     .footer {
       margin-top: 40px;
@@ -548,7 +558,7 @@ export function downloadPortfolioDossier() {
       </div>
       <div class="contact-meta">
         <div>Email: <a href="mailto:deerghhadiyal@gmail.com">deerghhadiyal@gmail.com</a></div>
-        <div>YouTube: <a href="https://youtube.com/@deerghhadiyal">@deerghhadiyal</a></div>
+        <div>YouTube: <a href="${SOCIAL_LINKS.hacksYoutube}">HACKS EDITZ ${SOCIAL_LINKS.hacksHandle}</a></div>
         <div>Instagram: <a href="https://www.instagram.com/deergh_hadiyal/">@deergh_hadiyal</a></div>
       </div>
     </div>
@@ -587,7 +597,7 @@ export function downloadPortfolioDossier() {
 
     <div class="footer">
       <span>© 2026 Deergh Hadiyal · Video Editor & Content Creator</span>
-      <span>deerghhadiyal@gmail.com · youtube.com/@deerghhadiyal</span>
+      <span>${SOCIAL_LINKS.email} · ${SOCIAL_LINKS.hacksEditLabel}</span>
     </div>
   </div>
 </body>
