@@ -34,6 +34,17 @@ import {
 } from './data/portfolioData';
 
 const PORTFOLIO_PDF_URL = '/Deergh_Hadiyal_Video_Editor_Resume.pdf';
+const LATEST_CREATIONS = [
+  { id: 'latest-reel-13', title: 'REEL 13', label: 'Latest Reel', src: '/videos/REEL 13.mp4' },
+  {
+    id: 'latest-effect-craft',
+    title: '1-Effect Craft',
+    label: 'Featured Creation',
+    src: '/videos/1-Effect-Craft-AE-Final.mp4',
+    featured: true,
+  },
+  { id: 'latest-reel-14', title: 'REEL 14', label: 'Latest Reel', src: '/videos/REEL 14.mp4' },
+];
 const showcaseCarouselVideos = VIDEO_SHOWCASE.map((video, index) => ({
   id: index + 1,
   title: video.title,
@@ -618,6 +629,60 @@ export default function App() {
         />
 
         <div className="section-divider-glow" aria-hidden="true" />
+
+        {/* Latest three-video creation showcase */}
+        <section className="studio-section py-16 px-6 bg-[#111116] border-b border-[#B79BFF]/[0.06]">
+          <div className="max-w-[1200px] mx-auto">
+            <div className="text-center mb-8" data-reveal>
+              <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#B79BFF] mb-2">
+                Featured Work
+              </p>
+              <h2 className="font-display text-3xl sm:text-4xl font-bold text-[#F2EEE6]">
+                Latest Creation
+              </h2>
+            </div>
+
+            <div className="grid grid-cols-3 items-end gap-2 sm:gap-6 max-w-[720px] mx-auto" data-reveal>
+              {LATEST_CREATIONS.map((creation) => (
+                <article
+                  key={creation.id}
+                  className={`group relative w-full mx-auto aspect-[9/16] rounded-[14px] sm:rounded-[22px] overflow-hidden border bg-[#17171D] text-left transition-all duration-500 ${
+                    creation.featured
+                      ? 'sm:-translate-y-3 border-[#B79BFF]/55 shadow-[0_24px_70px_rgba(183,155,255,0.16)]'
+                      : 'border-[#B79BFF]/15 hover:border-[#B79BFF]/40'
+                  }`}
+                >
+                  <video
+                    src={creation.src}
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.025]"
+                    muted
+                    loop
+                    playsInline
+                    preload="auto"
+                    autoPlay
+                    onCanPlay={(event) => {
+                      void event.currentTarget.play().catch(() => undefined);
+                    }}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#111116]/95 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute left-4 right-4 bottom-4">
+                    {creation.featured && (
+                      <span className="inline-block mb-2 rounded-full bg-[#B79BFF] px-2.5 py-1 text-[10px] font-bold uppercase tracking-widest text-[#111116]">
+                        {creation.label}
+                      </span>
+                    )}
+                    <div className="flex items-end justify-between gap-3">
+                      <h3 className="font-display text-lg sm:text-xl font-bold text-[#F2EEE6]">
+                        {creation.title}
+                      </h3>
+                      <Eye className="w-4 h-4 mb-1 text-[#B79BFF] shrink-0" />
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* Experience & Core Formats Strip (Talking Head, Documentary, Speed Ramp, Car Edit, CapCut, HACKS & Sports Brand Page) */}
         <section className="studio-section py-12 px-6 bg-[#111116] border-b border-[#B79BFF]/[0.06]">
