@@ -631,8 +631,11 @@ export default function App() {
         <div className="section-divider-glow" aria-hidden="true" />
 
         {/* Latest three-video creation showcase */}
-        <section className="studio-section py-16 px-6 bg-[#111116] border-b border-[#B79BFF]/[0.06]">
-          <div className="max-w-[1200px] mx-auto">
+        <section
+          id="latest-creation"
+          className="studio-section py-16 px-6 bg-[#111116] border-b border-[#B79BFF]/[0.06]"
+        >
+          <div className="relative z-10 max-w-[1200px] mx-auto">
             <div className="text-center mb-8" data-reveal>
               <p className="text-xs font-mono-tabular uppercase tracking-widest text-[#B79BFF] mb-2">
                 Featured Work
